@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Task Timer</string>
+    <string name="widget_name">Task Timer</string>
+    <string name="widget_description">Open and late tasks, with a quick-add button.</string>
+    <string name="channel_name">Task alarms</string>
+    <string name="channel_description">Loud reminders when a task timer runs out.</string>
+</resources>
