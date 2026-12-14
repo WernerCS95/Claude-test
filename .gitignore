@@ -1,0 +1,2 @@
+# Built APKs are delivered separately, not stored in git
+*.apk
